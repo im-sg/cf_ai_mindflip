@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS decks;
+CREATE TABLE decks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  topic TEXT,
+  title TEXT,
+  cards_json TEXT, 
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

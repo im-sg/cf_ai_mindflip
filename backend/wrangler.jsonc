@@ -1,0 +1,9 @@
+{
+  "name": "mindflip-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-09-23",
+  "ai": {
+    "binding": "AI"
+  }
+  // No "workflows" section here anymore!
+}
